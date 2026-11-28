@@ -413,15 +413,27 @@ footer {
     }
 
     .registration {
-        width: 90%;
-        grid-template-columns: 1fr;
-        gap: 40px;
-        margin: 40px auto;
-    }
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 40px auto;
+}
 
-    .scanner-section {
-        width: 100%;
-    }
+.scanner-section {
+    width: 100%;
+    order: -1;
+}
+
+.form-section {
+    width: 100%;
+    order: 1;
+}
+
+.scanner-box {
+    max-width: 230px;
+    width: 100%;
+ }
 }
 
 @media (max-width: 400px) {
